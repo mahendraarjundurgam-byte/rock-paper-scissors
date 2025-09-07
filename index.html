@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="rock.css">
+</head>
+<body>
+    <div class="about-container">
+        <button id="toggle-about">About</button>
+    </div>
+    <div class="header-container">
+        <button id="new-game">New Game</button>
+        <h1>Rock Paper Scissor Game</h1>
+    </div>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="./images/rock.png" alt="rock" />
+        </div>
+        <div class="choice" id="paper">
+            <img src="./images/paper.png" alt="paper" />
+        </div>
+        <div class="choice" id="scissor">
+            <img src="./images/scissors.png" alt="scissor" />
+        </div>
+    </div>
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Comp</p>
+        </div>
+    </div>
+    <div class="msg-container">
+        <p id="msg">Play your Move</p>
+    </div>
+    <div class="about-box" id="about-box">
+        <h2>About the Game</h2>
+        <p>This is a Rock-Paper-Scissors game. It is a simple but fun game where you play against the computer.</p>
+        <h3>How to Play:</h3>
+        <ul>
+            <li>Click on Rock, Paper, or Scissor.</li>
+            <li>The computer will also choose one at random.</li>
+            <li>The winner is decided by the rules of the game.</li>
+            <h3>Game Rules</h3>
+            <ul>
+                <li>Rock beats Scissor</li>
+                <li>Paper beats Rock</li>
+                <li>Scissor beats Paper</li>
+            </ul>
+            <li>Scoreboard keeps track of your points vs computer.</li>
+        </ul>
+        <hr>
+        <h3>About Me</h3>
+        <p><b>Developer:</b> Arjun Reddy 😎</p>
+        <p><b>💌 Email:</b> mahendraarjundurgam@gmail.com</p>
+        <p><b>📞 Contact:</b> 8096957989</p>
+        <p><b>Version:</b> 1.0</p>
+    </div>
+    <script src="paper.js"></script>
+</body>
+</html>
